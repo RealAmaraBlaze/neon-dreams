@@ -23,7 +23,10 @@
     <h1>NEON<br>DREAMS</h1>
     <p class="tag">ARE COMING!</p>
   </div>
+  <button type="button" class="playbtn pulse" id="playbtn" aria-label="Play theme and narration">PLAY</button>
   <a class="down" href="#pages">SCROLL ▼</a>
+  <audio id="theme" src="media/theme.m4a" loop preload="auto"></audio>
+  <audio id="vo" src="media/narration.m4a" preload="auto"></audio>
 </header>
 
 <main>
@@ -31,8 +34,10 @@
   <section class="pages" id="pages">
     <p class="sample">SAMPLE ORIGIN STORIES · MADE-UP PLACEHOLDER</p>
     <h2>Issue One</h2>
+    <p class="mast">A demo comic from the neon city</p>
 
     <article class="spread s1">
+      <span class="pg">PAGE 1</span>
       <figure>
         <img src="media/art/circuit.jpg" alt="Portrait of a young man with messy black hair, cyan-blue eyes, circuit lines running down the left side of his face and neck, a circular cyan ear gauge, and a black jacket piped in yellow and cyan, on a pink, cyan and yellow halftone background." width="784" height="1168">
         <figcaption>Art by <a href="https://x.com/STFUnion/status/2128876488967524524" target="_blank" rel="noopener">@STFUnion</a></figcaption>
@@ -45,6 +50,7 @@
     </article>
 
     <article class="spread s2">
+      <span class="pg">PAGE 2</span>
       <figure>
         <img src="media/art/chrome.jpg" alt="Portrait of a woman looking back over her shoulder, short dark hair, purple eyes, a small plate at her left temple, a long geometric earring, a black suit with yellow harness straps and a pink hip panel, and a chrome left arm lined in cyan, on bold pink, yellow and cyan triangles." width="1152" height="1728">
         <figcaption>Art by <a href="https://x.com/STFUnion/status/2128872546103902602" target="_blank" rel="noopener">@STFUnion</a></figcaption>
@@ -57,6 +63,7 @@
     </article>
 
     <article class="spread s3">
+      <span class="pg">PAGE 3</span>
       <figure>
         <img src="media/art/runway.jpg" alt="A pale woman with a long pink braid walks a cyan-lit runway in a glossy black dress and boots, cyan lines at her knees, and a wide yellow cape, with a dark crowd of silhouettes on either side." width="1056" height="1920">
         <figcaption>Art by <a href="https://x.com/STFUnion/status/2125946190529224832" target="_blank" rel="noopener">@STFUnion</a> · still from the CyberPop clip</figcaption>
@@ -93,8 +100,10 @@
 
 <footer>
   <p class="big">NEON DREAMS</p>
-  <p>Story, quotes and origin blurbs are made-up samples. Not official.</p>
+  <p>Story, quotes, origin blurbs and narration are made-up samples. Not official.</p>
   <p>Artwork and teaser video by <a href="https://x.com/STFUnion/status/2128864399255589137" target="_blank" rel="noopener">@STFUnion on X</a></p>
+  <p>Theme and narration are original to this demo.</p>
 </footer>
+<script src="main.js"></script>
 </body>
 </html>

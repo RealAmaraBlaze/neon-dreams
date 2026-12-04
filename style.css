@@ -66,3 +66,29 @@ footer a{color:var(--cy)}
 .s3 .blurb h3{color:var(--ye);-webkit-text-stroke:3px var(--ink)}
 .blurb p:not(.sample){background:var(--paper);border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:16px 18px}
 @media (max-width:720px){.spread{grid-template-columns:1fr;box-shadow:7px 7px 0 var(--ink)}.nav span a:last-child{display:none}}
+
+/* play button — visible on load, comic burst */
+.playbtn{position:absolute;z-index:4;left:clamp(14px,4vw,36px);bottom:calc(20px + env(safe-area-inset-bottom));width:92px;height:92px;border-radius:50%;border:5px solid var(--ink);background:var(--ye);color:var(--ink);font:400 1.55rem/1 Bangers,Impact,sans-serif;letter-spacing:.06em;cursor:pointer;box-shadow:6px 6px 0 var(--ink),0 0 0 6px var(--pk);text-align:center;padding:0}
+.playbtn:hover,.playbtn:focus-visible{background:var(--cy);outline:none}
+.playbtn.playing{background:var(--pk);color:var(--paper);box-shadow:6px 6px 0 var(--ink),0 0 0 6px var(--ye)}
+.playbtn.pulse{animation:pop 1.15s ease-in-out 0.4s 5}
+@keyframes pop{0%,100%{transform:scale(1)}40%{transform:scale(1.14)}55%{transform:scale(.96)}70%{transform:scale(1.08)}}
+.mast{max-width:1100px;margin:-.6rem auto 1.6rem;font-family:Bangers,Impact,sans-serif;font-size:1.25rem;letter-spacing:.08em}
+.spread{position:relative;overflow:hidden}
+html.js .spread{opacity:0;transform:translateY(28px);transition:opacity .55s ease,transform .55s ease}
+html.js .spread.in{opacity:1;transform:none}
+.spread .pg{position:absolute;top:10px;right:12px;z-index:2;background:var(--ink);color:var(--ye);font:400 .85rem/1 Bangers,Impact,sans-serif;letter-spacing:.12em;padding:5px 9px;border:3px solid var(--ye)}
+html.js .panel,html.js .quotes blockquote,html.js .story{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s ease}
+html.js .panel.in,html.js .quotes blockquote.in,html.js .story.in{opacity:1;transform:none}
+.panel.yellow{transition-delay:.08s}
+.panel.pink{transition-delay:.16s}
+.q2{transition-delay:.08s}
+.q3{transition-delay:.16s}
+@media (prefers-reduced-motion:reduce){
+  .playbtn.pulse,.playbtn{animation:none}
+  .spread,.panel,.quotes blockquote,.story{opacity:1;transform:none;transition:none}
+}
+@media (max-width:720px){
+  .playbtn{width:78px;height:78px;font-size:1.3rem;left:12px}
+  .spread .pg{top:8px;right:8px}
+}
