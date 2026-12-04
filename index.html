@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neon Dreams</title>
+<meta name="description" content="Neon Dreams are coming.">
+<meta property="og:title" content="Neon Dreams">
+<meta property="og:description" content="Neon Dreams are coming.">
+<meta property="og:image" content="https://realamarablaze.github.io/neon-dreams/media/poster.jpg">
+<meta name="theme-color" content="#05050a">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a href="#top" class="brand">NEON<span>DREAMS</span></a>
+  <nav><a href="#about">About</a><a href="#frames">Frames</a><a href="#notify">Updates</a></nav>
+</header>
+
+<!-- Pinned hero: full-bleed video that, on scroll, shrinks into a framed player so it's obvious it's a video -->
+<section class="stage" id="top">
+  <div class="pin">
+    <div class="frame" id="frame">
+      <video id="hero" autoplay muted loop playsinline preload="auto" poster="media/poster.jpg" aria-label="Neon Dreams teaser video">
+        <source src="media/hero.mp4" type="video/mp4">
+      </video>
+      <div class="scan"></div>
+      <div class="chrome" id="chrome" aria-hidden="false">
+        <span class="badge"><i></i> REC · TEASER</span>
+        <span class="time" id="time">0:00 / 0:15</span>
+        <button class="ctl" id="pp" aria-label="Pause video">❚❚</button>
+        <button class="ctl" id="mute" aria-label="Unmute video">🔇</button>
+        <div class="bar"><b id="bar"></b></div>
+      </div>
+    </div>
+    <div class="title" id="title">
+      <h1>NEON<br>DREAMS</h1>
+      <p>Are coming.</p>
+    </div>
+    <div class="cue" id="cue"><span>Scroll</span><i></i></div>
+  </div>
+</section>
+
+<main>
+  <section class="block" id="about">
+    <p class="kicker">// transmission</p>
+    <h2>That was moving footage.<br>The city never sleeps.</h2>
+    <p class="lead">A teaser from a world of magenta streets, cyan screens and yellow headlights. Neon Dreams is on its way — scroll up to watch the clip play inside its frame, or down for the first look.</p>
+  </section>
+
+  <section class="block cards" id="frames">
+    <article><b>01</b><h3>The Grid</h3><p>A city built from light, seen from above.</p></article>
+    <article><b>02</b><h3>The Code</h3><p>Glowing terminals, and someone reading between the lines.</p></article>
+    <article><b>03</b><h3>The Walk</h3><p>Crowds in colour, moving to a beat you can almost hear.</p></article>
+  </section>
+
+  <section class="block" id="notify">
+    <p class="kicker">// status</p>
+    <h2>Signal incoming.</h2>
+    <p class="lead">More soon. Check back for updates.</p>
+  </section>
+</main>
+
+<footer>
+  <p>© Neon Dreams</p>
+  <p class="credit">Teaser video: <a href="https://x.com/STFUnion/status/2128864399255589137" target="_blank" rel="noopener">@STFUnion on X</a></p>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
