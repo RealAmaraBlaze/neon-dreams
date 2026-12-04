@@ -8,79 +8,51 @@
 <meta property="og:title" content="Neon Dreams">
 <meta property="og:description" content="Neon Dreams are coming.">
 <meta property="og:image" content="https://realamarablaze.github.io/neon-dreams/media/poster.jpg">
-<meta name="theme-color" content="#05050a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="nav" id="nav">
-  <a href="#top" class="brand">NEON<span>DREAMS</span></a>
-  <nav><a href="#about">About</a><a href="#frames">Frames</a><a href="#story">Story</a><a href="#notify">Updates</a></nav>
+<header class="hero" id="top">
+  <video autoplay muted loop playsinline preload="auto" poster="media/poster.jpg" aria-hidden="true">
+    <source src="media/hero.mp4" type="video/mp4">
+  </video>
+  <nav class="nav"><a class="brand" href="#top">NEON DREAMS</a><span><a href="#story">Story</a><a href="#quotes">Quotes</a></span></nav>
+  <div class="title">
+    <h1>NEON<br>DREAMS</h1>
+    <p class="tag">ARE COMING!</p>
+  </div>
+  <a class="down" href="#panels">SCROLL ▼</a>
 </header>
 
-<!-- Pinned hero: full-bleed video that, on scroll, shrinks into a framed player so it's obvious it's a video -->
-<section class="stage" id="top">
-  <div class="pin">
-    <div class="frame" id="frame">
-      <video id="hero" autoplay muted loop playsinline preload="auto" poster="media/poster.jpg" aria-label="Neon Dreams teaser video">
-        <source src="media/hero.mp4" type="video/mp4">
-      </video>
-      <div class="scan"></div>
-      <div class="chrome" id="chrome" aria-hidden="false">
-        <span class="badge"><i></i> REC · TEASER</span>
-        <span class="time" id="time">0:00 / 0:15</span>
-        <button class="ctl" id="pp" aria-label="Pause video">❚❚</button>
-        <button class="ctl" id="mute" aria-label="Unmute video">🔇</button>
-        <div class="bar"><b id="bar"></b></div>
-      </div>
-    </div>
-    <div class="title" id="title">
-      <h1>NEON<br>DREAMS</h1>
-      <p>Are coming.</p>
-    </div>
-    <div class="cue" id="cue"><span>Scroll</span><i></i></div>
-  </div>
-</section>
-
 <main>
-  <section class="block" id="about">
-    <p class="kicker">// transmission</p>
-    <h2>That was moving footage.<br>The city never sleeps.</h2>
-    <p class="lead">A teaser from a world of magenta streets, cyan screens and yellow headlights. Neon Dreams is on its way — scroll back up to watch the clip play inside its frame, or keep going for the first look.</p>
+  <section class="panels" id="panels">
+    <article class="panel cyan"><b>1</b><h2>The Grid</h2><p>A city built out of colour, seen from above.</p></article>
+    <article class="panel yellow"><b>2</b><h2>The Code</h2><p>Glowing screens and someone who reads between the lines.</p></article>
+    <article class="panel pink"><b>3</b><h2>The Walk</h2><p>A crowd in bright colour, moving to a beat you can almost hear.</p></article>
   </section>
 
-  <section class="block cards" id="frames">
-    <article><b>01 · sample</b><h3>The Grid</h3><p>A city built from light, seen from above.</p></article>
-    <article><b>02 · sample</b><h3>The Code</h3><p>Glowing terminals, and someone reading between the lines.</p></article>
-    <article><b>03 · sample</b><h3>The Walk</h3><p>Crowds in colour, moving to a beat you can almost hear.</p></article>
+  <section class="story" id="story">
+    <p class="sample">SAMPLE STORY · MADE-UP PLACEHOLDER</p>
+    <h2>The City That Dreamed Louder</h2>
+    <p>The city never turned its lights off at night. It turned them <mark>up</mark>. Pink poured down the avenues, cyan hummed in every window, and the trucks rolled through the crossings with their yellow headlights wide open.</p>
+    <p>Kiri read the city the way other people read faces. A flicker in the grid, a stray line of code on a borrowed screen, a crowd walking a half-beat too perfectly in step. Somewhere under all that colour, a signal was waiting for someone to notice it.</p>
+    <p>She noticed. She pulled up the hood of her black and yellow jacket, tapped the little blue light at her temple, and stepped off the curb into the bright. Behind her, the skyline took a deep breath and began, very quietly, to dream.</p>
   </section>
 
-  <section class="block sample" id="story">
-    <p class="kicker">// sample copy · placeholder · not official canon</p>
-    <h2>A short story, just to feel the tone.</h2>
-    <div class="story">
-      <p>The city did not turn its lights off at night. It turned them <em>up</em>. Magenta ran down the avenues like spilled ink, cyan hummed inside every window, and the trucks rolled through the intersections with their yellow headlights wide open, like they were daring anyone to blink.</p>
-      <p>Kiri read the city the way other people read faces. A flicker in the grid, a stray line of code on a borrowed screen, a crowd walking a half-beat too perfectly in step. Somewhere beneath the colour, a signal was waiting for someone to notice it.</p>
-      <p>She noticed. She pulled up the hood of her black and yellow jacket, tapped the small blue light at her temple, and stepped off the curb into the bright. Behind her, the whole skyline took a breath and began, very quietly, to dream.</p>
-    </div>
-    <blockquote class="quotes">
-      <p>“Every colour is a signal if you look long enough.”<cite>sample quote</cite></p>
-      <p>“The city never sleeps. It just dreams louder.”<cite>sample quote</cite></p>
-      <p>“Cyberpunk had the rain. We brought the colour.”<cite>sample quote</cite></p>
-    </blockquote>
-    <p class="note">Everything in this section is made-up placeholder text to show what the page could feel like. Names, lines and plot are not from the real project.</p>
-  </section>
-
-  <section class="block" id="notify">
-    <p class="kicker">// status</p>
-    <h2>Signal incoming.</h2>
-    <p class="lead">More soon. Check back for updates.</p>
+  <section class="quotes" id="quotes">
+    <p class="sample">SAMPLE QUOTES · MADE UP</p>
+    <blockquote class="q1">“Every colour is a signal if you look long enough.”</blockquote>
+    <blockquote class="q2">“The city never sleeps. It just dreams louder.”</blockquote>
+    <blockquote class="q3">“Cyberpunk had the rain. We brought the colour.”</blockquote>
   </section>
 </main>
 
 <footer>
-  <p>© Neon Dreams</p>
-  <p class="credit">Teaser video: <a href="https://x.com/STFUnion/status/2128864399255589137" target="_blank" rel="noopener">@STFUnion on X</a></p>
+  <p class="big">NEON DREAMS</p>
+  <p>Story and quotes above are made-up samples. Not official.</p>
+  <p>Teaser video by <a href="https://x.com/STFUnion/status/2128864399255589137" target="_blank" rel="noopener">@STFUnion on X</a></p>
 </footer>
-<script src="main.js"></script>
 </body>
 </html>
